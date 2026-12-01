@@ -1,0 +1,9 @@
+Evidencia: GA7-220501096-AA4-EV03 - Componente front-end del proyecto formativo
+Aprendiz: Andres Felipe Cardenas Arroyo
+Ficha: 3186668
+
+Repositorio del front-end (React):
+https://github.com/AndresCardenas10/ANDRESCARDENAS_AA4_EV03
+
+Repositorio del back-end (API REST que consume este front-end):
+https://github.com/AndresCardenas10/ANDRESCARDENAS_AA5_EV04
