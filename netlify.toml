@@ -1,0 +1,17 @@
+# Configuracion de despliegue del front-end en Netlify
+# Evidencia GA8-220501096-AA1-EV02
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# La aplicacion es de una sola pagina (SPA): React Router resuelve las rutas en
+# el navegador, por lo que cualquier direccion debe entregar index.html.
+# Sin esta regla, recargar /cliente/citas devolveria un error 404.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
