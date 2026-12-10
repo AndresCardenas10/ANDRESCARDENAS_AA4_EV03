@@ -12,7 +12,8 @@ export default defineConfig({
     globals: true,
     setupFiles: './src/pruebas/configuracion.js',
     include: ['src/pruebas/**/*.test.{js,jsx}'],
-    coverage: { reporter: ['text', 'html'], include: ['src/lib/**', 'src/componentes/**'] },
+    // Criterio de salida del plan de pruebas (GA9/GA11): la cobertura de lineas no puede bajar de 60 %
+    coverage: { reporter: ['text', 'html'], include: ['src/lib/**', 'src/componentes/**'], thresholds: { lines: 60 } },
   },
   server: {
     port: 5173,
