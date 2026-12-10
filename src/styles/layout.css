@@ -79,7 +79,7 @@ button.lateral__enlace {
 .superior__titulo { font-family: var(--font-serif); font-size: 1.4rem; margin: 0; }
 .superior__subtitulo { color: var(--gray-text); font-size: .85rem; margin: 0; }
 .superior__boton-menu { display: none; background: none; border: 0; cursor: pointer; color: var(--navy); }
-.panel__cuerpo { padding: 1.8rem; display: grid; gap: 1.5rem; align-content: start; }
+.panel__cuerpo { padding: 1.8rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; align-content: start; }
 
 @media (max-width: 900px) {
   .panel { grid-template-columns: 1fr; }
